@@ -40,3 +40,4 @@ int main() {
     printf("%d \n", count(head, key));
     return 0;
 }
+// Iterative Traversal – O(n) time and O(1) space
