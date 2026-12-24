@@ -2,6 +2,9 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+// QUESTION:-
+// Given the head of two singly linked lists that merge at some point to form a Y-shaped structure. The two lists may have different lengths and contain distinct nodes initially, but from the intersection point onward, they share the same sequence of nodes. Find the node at which the two linked lists first intersect.
+
 struct node
 {
     int data;
@@ -72,3 +75,6 @@ int main(){
     
 
 }
+
+// Two Nested Loops - O(m × n) Time and O(1) Space
+// The idea is to take each node of the first linked list and compare it with every node of the second list. The first common node that appears in both lists will be the intersection point.
